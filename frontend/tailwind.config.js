@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{ts,tsx}'], theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] }, colors: { ink: '#0b0d12', panel: '#151922', accent: '#e50914' } } }, plugins: [] }
